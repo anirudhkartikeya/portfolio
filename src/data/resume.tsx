@@ -108,7 +108,7 @@ export const DATA = {
       location: "Hyderabad, India",
       title: "Research Intern",
       logoUrl: "/logos/drdo.svg",
-      link: { label: "Research documentation", href: "" }, // TODO: paste DRDO docs URL
+      link: { label: "Research documentation", href: "https://drive.google.com/file/d/1sjgAJF5BpL9dlPUHdmfW8YaWxIHl6IFj/view?usp=sharing" },
       start: "Nov 2025",
       end: "Feb 2026",
       description:

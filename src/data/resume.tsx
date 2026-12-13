@@ -13,7 +13,7 @@ export const DATA = {
   name: "Kartikeya Anirudh Pisipati",
   preferredName: "Anirudh", // used in the "Hi, I'm ..." greeting
   initials: "AP",
-  url: "https://anirudhkartikeya.vercel.app", // update after deploying
+  url: "https://portfolio-smoky-seven-88.vercel.app", // your live site address
   location: "Gainesville, FL",
   locationLink: "https://www.google.com/maps/place/Gainesville,+FL",
   tagline: "AI Systems @ UF · ML & Deep Learning Engineer",
@@ -35,7 +35,7 @@ export const DATA = {
     caption:
       "Same seed, same street. The reactive car only sees where people are now; the LSTM car predicts their next 3 seconds (green = planned path).",
     stats: [
-      { value: "~50% → 0–4%", label: "runs touching a pedestrian, reactive vs. predictive" },
+      { value: "0–4%", label: "runs touching a pedestrian with prediction (reactive car: ~50%)" },
       { value: "0.914", label: "YOLO11 mAP50 (up from 0.873)" },
       { value: "1.18 m", label: "LSTM error on noisy tracks (baseline 2.56 m)" },
       { value: "200K", label: "trajectory sequences + 4,070 auto-labeled images" },

@@ -78,6 +78,17 @@ export default function WorkSection() {
           </AccordionTrigger>
           <AccordionContent className="p-0 ml-13 text-xs sm:text-sm text-muted-foreground">
             {work.description}
+            {work.link.href && (
+              <a
+                href={work.link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 flex w-fit items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium text-foreground transition-colors hover:bg-muted"
+              >
+                {work.link.label}
+                <ChevronRight className="h-3.5 w-3.5" aria-hidden />
+              </a>
+            )}
           </AccordionContent>
         </AccordionItem>
       ))}

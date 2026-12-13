@@ -234,3 +234,35 @@
   }
 
 }
+
+/* ---------- Custom visual effects (portfolio) ---------- */
+@property --border-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+.glow-border {
+  background: conic-gradient(from var(--border-angle), #0ea5e9, #8b5cf6, #ec4899, #10b981, #0ea5e9);
+  animation: border-spin 6s linear infinite;
+}
+@keyframes border-spin {
+  to { --border-angle: 360deg; }
+}
+.animated-gradient-text {
+  background: linear-gradient(90deg, #0ea5e9, #8b5cf6, #ec4899, #0ea5e9);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-pan 6s ease-in-out infinite;
+}
+@keyframes gradient-pan {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.stat-card:hover {
+  box-shadow: 0 10px 30px -12px rgb(14 165 233 / 0.45);
+}
+@media (prefers-reduced-motion: reduce) {
+  .glow-border, .animated-gradient-text { animation: none; }
+}

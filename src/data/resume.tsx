@@ -22,7 +22,7 @@ export const DATA = {
     "I build ML and deep learning systems end to end: collect the data, train the model, prove it works, and ship it.",
   summary:
     "I'm a master's student in [AI Systems at the University of Florida](/#education), and I like working hands-on with models, not just calling APIs. My main project, [SEE YOU COMING](/#featured), is a self-driving car simulation where YOLO11 and an LSTM predict where pedestrians will walk. It's tested over hundreds of unseen seeded runs, deployed as a monitored API, and a paper is in preparation. I presented it at the UF Nelms IoT workshop. Right now I'm building [ThriveOn](/#projects), an agentic health assistant using LangGraph and GraphRAG. Before UF, I built [deep reinforcement learning navigation for unmanned vehicles at DRDO](/#work) and trained medical imaging models at NIT Warangal.",
-  avatarUrl: "", // put your photo in /public (e.g. /me.jpg) and set "/me.jpg" here
+  avatarUrl: "/me.jpg", // your photo lives in /public/me.jpg
 
   // Featured project (big video section near the top)
   featured: {
